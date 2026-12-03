@@ -1,0 +1,26 @@
+{
+  "byteCounts" : {
+    "KMLocationSDK.xcframework.zip" : 29669561,
+    "TJLabsFrameworks.zip" : 38457810
+  },
+  "checksums" : {
+    "KMLocationSDK.xcframework.zip" : "710c1519ca1a26b20c0f6882cb018c25daad084d0e52e50b082f3cbb06319f1f",
+    "TJLabsFrameworks.zip" : "18543e0cae995b8c4a218ce6a1ac1e87095617e4e06aab7c5bcb838129ebe7fa"
+  },
+  "consumerVerified" : true,
+  "distribution" : "spm",
+  "edition" : "pro",
+  "OlympusSDK" : "0.3.11",
+  "signingIdentity" : "iPhone Distribution: Kakao Mobility Corp.",
+  "sourceBranch" : "kmp\/steve\/dev",
+  "sourceCommit" : "0c473d2a12f8658854ccfbc6de897d9949784c53",
+  "sourceDirty" : true,
+  "sourcePath" : "\/Users\/steve.ham\/Documents\/Work\/Android\/location-sdk-core-kmp",
+  "sourceStatus" : "M navi\/src\/commonMain\/kotlin\/com\/kakaomobility\/location\/navi\/api\/CommonLocationManager.kt\n M navi\/src\/commonMain\/kotlin\/com\/kakaomobility\/location\/navi\/domain\/usecase\/VehicleOutdoorPositionUseCase.kt\n M navi\/src\/withFin\/kotlin\/com\/kakaomobility\/location\/navi\/data\/repository\/positioning\/FinRepository.kt\n M navi\/src\/withFin\/kotlin\/com\/kakaomobility\/location\/navi\/data\/repository\/positioning\/IOSFinRepository.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/api\/CommonLocationSdkIndoorClient.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/data\/repository\/geofence\/ParkingGeofenceRepository.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/data\/source\/remote\/gateway\/GatewayDataSource.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/domain\/usecase\/FloorDetectionUseCase.kt",
+  "sourceUntrackedChecksums" : {
+
+  },
+  "TJJupiterSDK" : "2.0.24",
+  "version" : "1.5101.12",
+  "xcode" : "Xcode 27.2\nBuild version 27B52"
+}
