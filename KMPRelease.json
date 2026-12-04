@@ -1,0 +1,26 @@
+{
+  "byteCounts" : {
+    "KMLocationSDK.xcframework.zip" : 29726423,
+    "TJLabsFrameworks.zip" : 38457810
+  },
+  "checksums" : {
+    "KMLocationSDK.xcframework.zip" : "9364d76b15b55528c09047555c67aeae2357cecbe6738913b6a38278c76936fa",
+    "TJLabsFrameworks.zip" : "68fbcaa1d8b383f6746b5f3244d18a56bae557b9d0ef88270bba18cfc6ee96fc"
+  },
+  "consumerVerified" : true,
+  "distribution" : "spm",
+  "edition" : "pro",
+  "OlympusSDK" : "0.3.11",
+  "signingIdentity" : "iPhone Distribution: Kakao Mobility Corp.",
+  "sourceBranch" : "kmp\/steve\/dev",
+  "sourceCommit" : "40b1507e36b381534e0397679c361ef7d330c8e9",
+  "sourceDirty" : true,
+  "sourcePath" : "\/Users\/steve.ham\/Documents\/Work\/Android\/location-sdk-core-kmp",
+  "sourceStatus" : "M AGENTS.md\n M navi\/src\/withFin\/kotlin\/com\/kakaomobility\/location\/navi\/data\/repository\/positioning\/IOSFinRepository.kt\n M src\/iosMain\/kotlin\/com\/kakaomobility\/locationx\/core\/wrapper\/LogWrapper.ios.kt",
+  "sourceUntrackedChecksums" : {
+
+  },
+  "TJJupiterSDK" : "2.0.24",
+  "version" : "1.5101.15",
+  "xcode" : "Xcode 27.2\nBuild version 27B52"
+}
