@@ -1,0 +1,26 @@
+{
+  "byteCounts" : {
+    "KMLocationSDK.xcframework.zip" : 29684494,
+    "TJLabsFrameworks.zip" : 38457810
+  },
+  "checksums" : {
+    "KMLocationSDK.xcframework.zip" : "89b77203e1451674785d5fab3dce76d5b363609d00d54da51b792dc7c2b3095f",
+    "TJLabsFrameworks.zip" : "408e888209c19a5bd08e7e026269e60859cbb6b61ff077e494c9f2111666f359"
+  },
+  "consumerVerified" : true,
+  "distribution" : "spm",
+  "edition" : "pro",
+  "OlympusSDK" : "0.3.11",
+  "signingIdentity" : "iPhone Distribution: Kakao Mobility Corp.",
+  "sourceBranch" : "kmp\/steve\/dev",
+  "sourceCommit" : "9cc0ff21b72bf043b20ceb3274231604fab2a3af",
+  "sourceDirty" : true,
+  "sourcePath" : "\/Users\/steve.ham\/Documents\/Work\/Android\/location-sdk-core-kmp",
+  "sourceStatus" : "M AGENTS.md\n M navi\/src\/commonMain\/kotlin\/com\/kakaomobility\/location\/navi\/api\/CommonLocationManager.kt\n M navi\/src\/commonMain\/kotlin\/com\/kakaomobility\/location\/navi\/domain\/usecase\/VehicleOutdoorPositionUseCase.kt\n M navi\/src\/withFin\/kotlin\/com\/kakaomobility\/location\/navi\/data\/repository\/positioning\/FinRepository.kt\n M navi\/src\/withFin\/kotlin\/com\/kakaomobility\/location\/navi\/data\/repository\/positioning\/IOSFinRepository.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/api\/CommonLocationSdkIndoorClient.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/data\/repository\/geofence\/ParkingGeofenceRepository.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/data\/repository\/logging\/SensorAnalysisLocalLoggingRepository.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/data\/source\/remote\/gateway\/GatewayDataSource_Sender.kt\n M src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/domain\/usecase\/FloorDetectionUseCase.kt\n?? src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/wrapper\/FieldLog.kt",
+  "sourceUntrackedChecksums" : {
+    "src\/commonMain\/kotlin\/com\/kakaomobility\/locationx\/core\/wrapper\/FieldLog.kt" : "d40d506e57039d14b412debb1b83770b9688f8325d37b5db814d283840de27d8"
+  },
+  "TJJupiterSDK" : "2.0.24",
+  "version" : "1.5101.16",
+  "xcode" : "Xcode 27.2\nBuild version 27B52"
+}
