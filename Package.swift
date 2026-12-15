@@ -5,8 +5,8 @@ import PackageDescription
 
 let sdkName = "KMLocationSDK"
 
-let binaryUrl = "https://devrepo.kakaomobility.com/repository/LocationCocoaPod/locationsdk-ios/1.5.101/KMLocationSDK.xcframework.zip"
-let checksum = "a62970a48d8fadc416fc7de9f8a9c031fdd2083ffd9513dca6fc758a37eb125d"
+let binaryUrl = "https://devrepo.kakaomobility.com/repository/LocationCocoaPod/locationsdk-ios/1.5.102/KMLocationSDK.xcframework.zip"
+let checksum = "534e04dd359256424f0718beb3c4b7af2a1daa809d5bc6d39fe098ed173cce01"
 
 let package = Package(
     name: sdkName,
