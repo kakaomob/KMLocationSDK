@@ -1,0 +1,26 @@
+{
+  "byteCounts" : {
+    "KMLocationSDK.xcframework.zip" : 28836837,
+    "TJLabsFrameworks.zip" : 38457810
+  },
+  "checksums" : {
+    "KMLocationSDK.xcframework.zip" : "c568ff437c28fa07a9e41855a57e767e4d79a14508f2084a118d729ea2477c11",
+    "TJLabsFrameworks.zip" : "5cd48113ca1d2ff7867650f99996c3708ede63b4e50da20ea04d4a3da50ceffc"
+  },
+  "consumerVerified" : true,
+  "distribution" : "spm",
+  "edition" : "pro",
+  "OlympusSDK" : "0.3.11",
+  "signingIdentity" : "iPhone Distribution: Kakao Mobility Corp.",
+  "sourceBranch" : "kmp\/steve\/dev",
+  "sourceCommit" : "03198fb75d7ecc08c5360f39791b1e71ad719b0d",
+  "sourceDirty" : false,
+  "sourcePath" : "\/Users\/steve.ham\/Documents\/Work\/Android\/location-sdk-core-kmp",
+  "sourceStatus" : "",
+  "sourceUntrackedChecksums" : {
+
+  },
+  "TJJupiterSDK" : "2.0.24",
+  "version" : "1.5102.1",
+  "xcode" : "Xcode 27.3\nBuild version 27C47"
+}
